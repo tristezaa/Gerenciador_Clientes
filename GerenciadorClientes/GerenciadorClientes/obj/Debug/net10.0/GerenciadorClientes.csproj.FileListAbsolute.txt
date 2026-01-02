@@ -1,0 +1,14 @@
+D:\Cursos\C#\projetos\GerenciadorClientes\GerenciadorClientes\bin\Debug\net10.0\GerenciadorClientes.exe
+D:\Cursos\C#\projetos\GerenciadorClientes\GerenciadorClientes\bin\Debug\net10.0\GerenciadorClientes.deps.json
+D:\Cursos\C#\projetos\GerenciadorClientes\GerenciadorClientes\bin\Debug\net10.0\GerenciadorClientes.runtimeconfig.json
+D:\Cursos\C#\projetos\GerenciadorClientes\GerenciadorClientes\bin\Debug\net10.0\GerenciadorClientes.dll
+D:\Cursos\C#\projetos\GerenciadorClientes\GerenciadorClientes\bin\Debug\net10.0\GerenciadorClientes.pdb
+D:\Cursos\C#\projetos\GerenciadorClientes\GerenciadorClientes\obj\Debug\net10.0\GerenciadorClientes.GeneratedMSBuildEditorConfig.editorconfig
+D:\Cursos\C#\projetos\GerenciadorClientes\GerenciadorClientes\obj\Debug\net10.0\GerenciadorClientes.AssemblyInfoInputs.cache
+D:\Cursos\C#\projetos\GerenciadorClientes\GerenciadorClientes\obj\Debug\net10.0\GerenciadorClientes.AssemblyInfo.cs
+D:\Cursos\C#\projetos\GerenciadorClientes\GerenciadorClientes\obj\Debug\net10.0\GerenciadorClientes.csproj.CoreCompileInputs.cache
+D:\Cursos\C#\projetos\GerenciadorClientes\GerenciadorClientes\obj\Debug\net10.0\GerenciadorClientes.dll
+D:\Cursos\C#\projetos\GerenciadorClientes\GerenciadorClientes\obj\Debug\net10.0\refint\GerenciadorClientes.dll
+D:\Cursos\C#\projetos\GerenciadorClientes\GerenciadorClientes\obj\Debug\net10.0\GerenciadorClientes.pdb
+D:\Cursos\C#\projetos\GerenciadorClientes\GerenciadorClientes\obj\Debug\net10.0\GerenciadorClientes.genruntimeconfig.cache
+D:\Cursos\C#\projetos\GerenciadorClientes\GerenciadorClientes\obj\Debug\net10.0\ref\GerenciadorClientes.dll

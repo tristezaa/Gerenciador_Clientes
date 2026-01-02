@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Cursos\\C#\\projetos\\GerenciadorClientes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BE49AF07-83E1-D3E5-D94F-7ADA389DA46C}|GerenciadorClientes\\GerenciadorClientes.csproj|d:\\cursos\\c#\\projetos\\gerenciadorclientes\\gerenciadorclientes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BE49AF07-83E1-D3E5-D94F-7ADA389DA46C}|GerenciadorClientes\\GerenciadorClientes.csproj|solutionrelative:gerenciadorclientes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Cursos\\C#\\projetos\\GerenciadorClientes\\GerenciadorClientes\\Program.cs",
+              "RelativeDocumentMoniker": "GerenciadorClientes\\Program.cs",
+              "ToolTip": "D:\\Cursos\\C#\\projetos\\GerenciadorClientes\\GerenciadorClientes\\Program.cs",
+              "RelativeToolTip": "GerenciadorClientes\\Program.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAkwJsAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-23T23:37:10.112Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
